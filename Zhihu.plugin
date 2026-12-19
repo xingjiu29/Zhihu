@@ -5,35 +5,55 @@
 #!loon_version = 3.5.3(1014)
 
 [Argument]
-hideHomeActivityTab = switch, true, false, tag = 隐藏首页活动Tab(CLUB), desc = 隐藏首页顶部 CLUB 等活动标签
-hideHomeHotTab = switch, true, false, tag = 隐藏首页「热榜」Tab, desc = 隐藏首页顶部热榜标签
-hideHomeAudioEntry = switch, true, false, tag = 隐藏首页右上角「听」, desc = 关闭 home_tabbar_audio_entry 云控
-hideSearchPreset = switch, true, false, tag = 隐藏搜索框预设热词, desc = 隐藏首页与搜索框默认推荐热词
-hideSearchGuess = switch, true, false, tag = 隐藏搜索页「猜你想搜」, desc = 隐藏搜索页猜你想搜模块
-hideSearchHot = switch, true, false, tag = 隐藏搜索页「大家都在搜」, desc = 隐藏搜索页热搜榜
-hideSearchAI = switch, true, false, tag = 隐藏搜索页「AI 搜索」, desc = 隐藏 AI 搜索开关、结果页 AI 标签与卡片
-hideSearchVoice = switch, true, false, tag = 隐藏「按住提问/继续提问」, desc = 关闭搜索语音与底部继续提问栏
-hideSearchRelated = switch, true, false, tag = 隐藏「相关搜索」, desc = 隐藏搜索结果与回答流中的相关搜索
-hideFollowContacts = switch, true, false, tag = 隐藏「通讯录/推荐关注」, desc = 隐藏关注页通讯录横幅与推荐关注
-hideFollowRecommend = switch, true, false, tag = 隐藏关注页「为你推荐」, desc = 隐藏关注页非关注答主推荐卡片
-hidePushGuide = switch, true, false, tag = 隐藏「开启推送通知」弹窗, desc = 隐藏消息页与各场景开启通知引导
-hideAnswerClub = switch, true, false, tag = 隐藏回答「相关圈子」, desc = 隐藏回答底部相关圈子推荐
-hideAnswerSearchWord = switch, true, false, tag = 隐藏回答底部搜索词, desc = 隐藏回答下方热门搜索词胶囊
-hideAnswerGift = switch, true, false, tag = 隐藏回答「送礼物」, desc = 隐藏回答底部礼物打赏按钮
-hideAnswerColumn = switch, true, false, tag = 隐藏回答「内容所属专栏」, desc = 隐藏回答底部专栏推荐卡片
-hideAnswerHotComment = switch, true, false, tag = 隐藏回答底部悬浮热评, desc = 隐藏回答底部悬浮热评条
-hideNextRender = switch, true, false, tag = 隐藏文章/回答下方相关帖子, desc = 隐藏点开文章或回答后下方所有推荐帖子
-hideCommentHeader = switch, true, false, tag = 隐藏评论区顶部推荐与作者卡, desc = 隐藏评论区「大家在讨论」与作者卡片
-hideCommentSurvey = switch, true, false, tag = 隐藏评论氛围调查, desc = 隐藏评论区底部满意度表情调查
-hideSidebarMenu = switch, true, false, tag = 隐藏我的侧边栏多余菜单, desc = 隐藏书架/钱包/课程/商城/会员好礼/云空间等
-hideMineCards = switch, true, false, tag = 隐藏我的页会员横滑卡, desc = 隐藏盐选/知识会员卡
-hideMineWidgets = switch, false, true, tag = 隐藏我的页功能横滑卡(防卡死默认关), desc = 隐藏最近浏览/书架/星系/圈子，如卡死请保持关闭
-hideMineInspiration = switch, true, false, tag = 隐藏我的页「灵感」Tab, desc = 隐藏个人主页中的灵感标签
+homeClub = switch, true, tag = 首页-活动Tab(CLUB), desc = 隐藏首页顶部 CLUB 等活动标签
+homeHot = switch, true, tag = 首页-热榜Tab, desc = 隐藏首页顶部热榜标签
+homeAudio = switch, true, tag = 首页-右上角听, desc = 关闭顶栏右上角听书入口（需重启）
+sPreset = switch, true, tag = 搜索-搜索框预设热词, desc = 隐藏首页与搜索框默认推荐热词
+sGuess = switch, true, tag = 搜索-猜你想搜, desc = 隐藏搜索页猜你想搜并关闭缓存骨架屏
+sHot = switch, true, tag = 搜索-大家都在搜, desc = 隐藏搜索页热搜榜并关闭缓存骨架屏
+sAI = switch, true, tag = 搜索-AI搜索, desc = 隐藏 AI 搜索开关、结果页 AI 标签与卡片
+sVoiceHold = switch, true, tag = 搜索-按住提问, desc = 关闭搜索主页语音按住提问按钮（需重启）
+sVoiceBar = switch, true, tag = 搜索-继续提问或按住说话, desc = 关闭搜索结果底部继续提问栏（需重启）
+sRelSearch = switch, true, tag = 搜索-搜索结果相关搜索, desc = 隐藏搜索结果页中的相关搜索模块
+sRelAnswer = switch, true, tag = 搜索-回答流相关搜索, desc = 隐藏回答流插页中的相关搜索模块
+flContact = switch, true, tag = 关注-通讯录朋友横幅, desc = 隐藏关注页通讯录朋友引导横幅
+flRecFollow = switch, true, tag = 关注-推荐关注列表, desc = 隐藏关注页推荐关注答主列表
+flRecFeed = switch, true, tag = 关注-为你推荐, desc = 隐藏关注页非关注答主推荐卡片
+ansClub = switch, true, tag = 回答-相关圈子, desc = 隐藏回答底部相关圈子推荐
+ansSearch = switch, true, tag = 回答-底部搜索词, desc = 隐藏回答下方热门搜索词胶囊
+ansGift = switch, true, tag = 回答-送礼物, desc = 隐藏回答底部礼物打赏按钮
+ansCol = switch, true, tag = 回答-内容所属专栏, desc = 隐藏回答底部所属专栏推荐卡片
+ansHotCmt = switch, true, tag = 回答-底部悬浮热评, desc = 隐藏回答底部悬浮热评条
+ansNext = switch, true, tag = 回答-下方全部相关帖子, desc = 隐藏点开文章或回答后下方所有推荐帖子
+cmtDiscuss = switch, true, tag = 评论-大家在讨论, desc = 隐藏评论区顶部大家在讨论引导条
+cmtAuthor = switch, true, tag = 评论-作者关注卡, desc = 隐藏评论区顶部作者信息卡片
+cmtSurvey = switch, true, tag = 评论-评论氛围调查, desc = 隐藏评论区底部满意度表情调查
+mcSvip = switch, true, tag = 我的-开通盐选会员卡, desc = 隐藏我的页横滑盐选会员卡片
+mcKvip = switch, true, tag = 我的-开通知识会员卡, desc = 隐藏我的页横滑知识会员卡片
+mcBookshelf = switch, true, tag = 我的-横滑卡我的书架, desc = 隐藏我的页横滑区我的书架（默认保留最近浏览）
+mcGalaxy = switch, true, tag = 我的-横滑卡社交星系, desc = 隐藏我的页横滑区知乎社交星系
+mcRing = switch, true, tag = 我的-横滑卡圈子广场, desc = 隐藏我的页横滑区圈子广场
+mineInsp = switch, true, tag = 我的-灵感Tab, desc = 隐藏个人主页中的灵感标签
+sbShelf = switch, true, tag = 侧边栏-我的书架, desc = 隐藏我的侧边栏「我的书架」
+sbWallet = switch, true, tag = 侧边栏-我的钱包, desc = 隐藏我的侧边栏「我的钱包」
+sbCourse = switch, true, tag = 侧边栏-我的课程, desc = 隐藏我的侧边栏「我的课程」
+sbYanxuan = switch, true, tag = 侧边栏-盐言作者助手, desc = 隐藏我的侧边栏「盐言作者助手」
+sbCoupon = switch, true, tag = 侧边栏-超赞包, desc = 隐藏我的侧边栏「超赞包」
+sbMall = switch, true, tag = 侧边栏-商城, desc = 隐藏我的侧边栏「商城」
+sbVipGift = switch, true, tag = 侧边栏-会员好礼, desc = 隐藏我的侧边栏「会员好礼」
+sbConsult = switch, true, tag = 侧边栏-付费咨询, desc = 隐藏我的侧边栏「付费咨询」
+sbAIWorks = switch, true, tag = 侧边栏-AI Works, desc = 隐藏我的侧边栏「AI Works」
+sbYearly = switch, true, tag = 侧边栏-年度盘点, desc = 隐藏我的侧边栏「年度盘点」
+sbCoin = switch, true, tag = 侧边栏-金币中心, desc = 隐藏我的侧边栏「金币中心」
+sbCloud = switch, true, tag = 侧边栏-云空间, desc = 隐藏我的侧边栏「云空间」
 
 [Script]
-http-request ^https:\/\/www\.zhihu\.com\/zhihu-clean-settings script-path = https://raw.githubusercontent.com/xingjiu29/Zhihu/refs/heads/main/Zhihu.js, requires-body = true, argument = {hideHomeActivityTab,hideHomeHotTab,hideHomeAudioEntry,hideKanshanTab,hideSearchPreset,hideSearchGuess,hideSearchHot,hideSearchAI,hideSearchVoice,hideSearchRelated,hideFollowContacts,hideFollowRecommend,hidePushGuide,hideAnswerClub,hideAnswerSearchWord,hideAnswerGift,hideAnswerColumn,hideAnswerHotComment,hideNextRender,hideCommentHeader,hideCommentSurvey,hideSidebarMenu,hideMineCards,hideMineWidgets,hideMineInspiration}, tag = 知乎开关面板
-http-response ^https:\/\/api\.zhihu\.com\/lab\/api\/config script-path = https://raw.githubusercontent.com/xingjiu29/Zhihu/refs/heads/main/Zhihu.js, requires-body = true, binary-body-mode = true, argument = {hideHomeActivityTab,hideHomeHotTab,hideHomeAudioEntry,hideKanshanTab,hideSearchPreset,hideSearchGuess,hideSearchHot,hideSearchAI,hideSearchVoice,hideSearchRelated,hideFollowContacts,hideFollowRecommend,hidePushGuide,hideAnswerClub,hideAnswerSearchWord,hideAnswerGift,hideAnswerColumn,hideAnswerHotComment,hideNextRender,hideCommentHeader,hideCommentSurvey,hideSidebarMenu,hideMineCards,hideMineWidgets,hideMineInspiration}, tag = 知乎实验配置
-http-response ^https:\/\/(api|page-info|m-cloud)\.zhihu\.com\/(commercial_api\/(launch_v2|real_time_launch_v2|real_time_second_floor_v2|real_time_pull_refresh_v2|app_float_layer|search_eggs|banners_v3\/(app_topstory_banner|app_float_corner)|(answer|article)\/\d+\/bottom-v2)|ad-style-service\/request|topstory\/recommend|root\/tab\/v2|search\/(preset_words|recommend_query\/v2|hot_search|tabs)|search_v3|people\/(sidebar_card|[^\/]+\/profile(\/tab)?)|unlimited\/go\/my_card\/all|moments\/contacts|moments_v3|me\/guides|guide_center\/strategy|(answers|articles)\/v2\/\d+|next-(content-)?render|comment_v5\/[^\/]+\/\d+\/(list-headers|root_comment)|api\/cloud\/zhihu\/config\/all)(\?|$) script-path = https://raw.githubusercontent.com/xingjiu29/Zhihu/refs/heads/main/Zhihu.js, requires-body = true, argument = {hideHomeActivityTab,hideHomeHotTab,hideHomeAudioEntry,hideKanshanTab,hideSearchPreset,hideSearchGuess,hideSearchHot,hideSearchAI,hideSearchVoice,hideSearchRelated,hideFollowContacts,hideFollowRecommend,hidePushGuide,hideAnswerClub,hideAnswerSearchWord,hideAnswerGift,hideAnswerColumn,hideAnswerHotComment,hideNextRender,hideCommentHeader,hideCommentSurvey,hideSidebarMenu,hideMineCards,hideMineWidgets,hideMineInspiration}, tag = 知乎去广告与净化
+http-request ^https:\/\/www\.zhihu\.com\/zhihu-clean-settings script-path=https://raw.githubusercontent.com/xingjiu29/Zhihu/refs/heads/main/Zhihu.js, timeout=10, tag=知乎-开关面板, argument={homeClub,homeHot,homeAudio,sPreset,sGuess,sHot,sAI,sVoiceHold,sVoiceBar,sRelSearch,sRelAnswer,flContact,flRecFollow,flRecFeed,ansClub,ansSearch,ansGift,ansCol,ansHotCmt,ansNext,cmtDiscuss,cmtAuthor,cmtSurvey,mcSvip,mcKvip,mcBookshelf,mcGalaxy,mcRing,mineInsp,sbShelf,sbWallet,sbCourse,sbYanxuan,sbCoupon,sbMall,sbVipGift,sbConsult,sbAIWorks,sbYearly,sbCoin,sbCloud}
+http-response ^https:\/\/api\.zhihu\.com\/lab\/api\/config(\?|$) script-path=https://raw.githubusercontent.com/xingjiu29/Zhihu/refs/heads/main/Zhihu.js, requires-body=true, binary-body-mode=true, timeout=10, tag=知乎-实验配置, argument={sAI,sVoiceHold,sVoiceBar,flRecFeed}
+http-response ^https:\/\/m-cloud\.zhihu\.com\/api\/cloud\/zhihu\/config\/all(\?|$) script-path=https://raw.githubusercontent.com/xingjiu29/Zhihu/refs/heads/main/Zhihu.js, requires-body=true, timeout=10, tag=知乎-云端配置, argument={homeAudio,sPreset,sGuess,sHot,sAI,sVoiceBar,ansGift,ansHotCmt}
+http-response ^https:\/\/api\.zhihu\.com\/people\/sidebar_card(\?|$) script-path=https://raw.githubusercontent.com/xingjiu29/Zhihu/refs/heads/main/Zhihu.js, requires-body=true, timeout=10, tag=知乎-侧边栏, argument={sbShelf,sbWallet,sbCourse,sbYanxuan,sbCoupon,sbMall,sbVipGift,sbConsult,sbAIWorks,sbYearly,sbCoin,sbCloud}
+http-response ^https:\/\/api\.zhihu\.com\/(unlimited\/go\/my_card\/all|people\/[^\/]+\/profile(\/tab)?)(\?|$) script-path=https://raw.githubusercontent.com/xingjiu29/Zhihu/refs/heads/main/Zhihu.js, requires-body=true, timeout=10, tag=知乎-我的页面, argument={mcSvip,mcKvip,mcBookshelf,mcGalaxy,mcRing,mineInsp}
+http-response ^https:\/\/(api|page-info)\.zhihu\.com\/(commercial_api\/(launch_v2|real_time_launch_v2|real_time_second_floor_v2|real_time_pull_refresh_v2|app_float_layer|search_eggs|banners_v3\/(app_topstory_banner|app_float_corner)|(answer|article)\/\d+\/bottom-v2)|ad-style-service\/request|topstory\/recommend|root\/tab\/v2|search\/(preset_words|recommend_query\/v2|hot_search|tabs)|search_v3|moments\/contacts|moments_v3|me\/guides|guide_center\/strategy|(answers|articles)\/v2\/\d+|next-(content-)?render|comment_v5\/[^\/]+\/\d+\/(list-headers|root_comment))(\?|$) script-path=https://raw.githubusercontent.com/xingjiu29/Zhihu/refs/heads/main/Zhihu.js, requires-body=true, timeout=10, tag=知乎-内容净化, argument={homeClub,homeHot,sPreset,sGuess,sHot,sAI,sRelSearch,sRelAnswer,flContact,flRecFollow,flRecFeed,ansClub,ansSearch,ansGift,ansCol,ansHotCmt,ansNext,cmtDiscuss,cmtAuthor,cmtSurvey}
 
 [MitM]
 hostname = api.zhihu.com, page-info.zhihu.com, m-cloud.zhihu.com, www.zhihu.com
