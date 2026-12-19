@@ -24,13 +24,16 @@ ansSearch = switch, true, tag = 回答-底部搜索词, desc = 隐藏回答下�
 ansGift = switch, true, tag = 回答-送礼物, desc = 隐藏回答底部礼物打赏按钮
 ansCol = switch, true, tag = 回答-内容所属专栏, desc = 隐藏回答底部所属专栏推荐卡片
 ansHotCmt = switch, true, tag = 回答-底部悬浮热评, desc = 隐藏回答底部悬浮热评条
+ansAudio = switch, true, tag = 回答-语音听过条, desc = 隐藏回答与文章内的播客听过朗读入口
+ansAISummary = switch, true, tag = 回答-AI总结与划重点, desc = 关闭正文划词/段评/AI 助手总结提示
 ansNext = switch, true, tag = 回答-下方全部相关帖子, desc = 隐藏点开文章或回答后下方所有推荐帖子
 cmtDiscuss = switch, true, tag = 评论-大家在讨论, desc = 隐藏评论区顶部大家在讨论引导条
 cmtAuthor = switch, true, tag = 评论-作者关注卡, desc = 隐藏评论区顶部作者信息卡片
 cmtSurvey = switch, true, tag = 评论-评论氛围调查, desc = 隐藏评论区底部满意度表情调查
 mcSvip = switch, true, tag = 我的-开通盐选会员卡, desc = 隐藏我的页横滑盐选会员卡片
 mcKvip = switch, true, tag = 我的-开通知识会员卡, desc = 隐藏我的页横滑知识会员卡片
-mcBookshelf = switch, true, tag = 我的-横滑卡我的书架, desc = 隐藏我的页横滑区我的书架（默认保留最近浏览）
+mcRecent = switch, true, tag = 我的-横滑卡最近浏览, desc = 隐藏我的页横滑区最近浏览
+mcBookshelf = switch, true, tag = 我的-横滑卡我的书架, desc = 隐藏我的页横滑区我的书架
 mcGalaxy = switch, true, tag = 我的-横滑卡社交星系, desc = 隐藏我的页横滑区知乎社交星系
 mcRing = switch, true, tag = 我的-横滑卡圈子广场, desc = 隐藏我的页横滑区圈子广场
 mineInsp = switch, true, tag = 我的-灵感Tab, desc = 隐藏个人主页中的灵感标签
@@ -48,12 +51,12 @@ sbCoin = switch, true, tag = 侧边栏-金币中心, desc = 隐藏我的侧边�
 sbCloud = switch, true, tag = 侧边栏-云空间, desc = 隐藏我的侧边栏「云空间」
 
 [Script]
-http-request ^https:\/\/www\.zhihu\.com\/zhihu-clean-settings script-path=https://raw.githubusercontent.com/xingjiu29/Zhihu/refs/heads/main/Zhihu.js, timeout=10, tag=知乎-开关面板, argument={homeClub,homeHot,homeAudio,sPreset,sGuess,sHot,sAI,sVoiceHold,sVoiceBar,sRelSearch,sRelAnswer,flContact,flRecFollow,flRecFeed,ansClub,ansSearch,ansGift,ansCol,ansHotCmt,ansNext,cmtDiscuss,cmtAuthor,cmtSurvey,mcSvip,mcKvip,mcBookshelf,mcGalaxy,mcRing,mineInsp,sbShelf,sbWallet,sbCourse,sbYanxuan,sbCoupon,sbMall,sbVipGift,sbConsult,sbAIWorks,sbYearly,sbCoin,sbCloud}
-http-response ^https:\/\/api\.zhihu\.com\/lab\/api\/config(\?|$) script-path=https://raw.githubusercontent.com/xingjiu29/Zhihu/refs/heads/main/Zhihu.js, requires-body=true, binary-body-mode=true, timeout=10, tag=知乎-实验配置, argument={sAI,sVoiceHold,sVoiceBar,flRecFeed}
-http-response ^https:\/\/m-cloud\.zhihu\.com\/api\/cloud\/zhihu\/config\/all(\?|$) script-path=https://raw.githubusercontent.com/xingjiu29/Zhihu/refs/heads/main/Zhihu.js, requires-body=true, timeout=10, tag=知乎-云端配置, argument={homeAudio,sPreset,sGuess,sHot,sAI,sVoiceBar,ansGift,ansHotCmt}
-http-response ^https:\/\/api\.zhihu\.com\/people\/sidebar_card(\?|$) script-path=https://raw.githubusercontent.com/xingjiu29/Zhihu/refs/heads/main/Zhihu.js, requires-body=true, timeout=10, tag=知乎-侧边栏, argument={sbShelf,sbWallet,sbCourse,sbYanxuan,sbCoupon,sbMall,sbVipGift,sbConsult,sbAIWorks,sbYearly,sbCoin,sbCloud}
-http-response ^https:\/\/api\.zhihu\.com\/(unlimited\/go\/my_card\/all|people\/[^\/]+\/profile(\/tab)?)(\?|$) script-path=https://raw.githubusercontent.com/xingjiu29/Zhihu/refs/heads/main/Zhihu.js, requires-body=true, timeout=10, tag=知乎-我的页面, argument={mcSvip,mcKvip,mcBookshelf,mcGalaxy,mcRing,mineInsp}
-http-response ^https:\/\/(api|page-info)\.zhihu\.com\/(commercial_api\/(launch_v2|real_time_launch_v2|real_time_second_floor_v2|real_time_pull_refresh_v2|app_float_layer|search_eggs|banners_v3\/(app_topstory_banner|app_float_corner)|(answer|article)\/\d+\/bottom-v2)|ad-style-service\/request|topstory\/recommend|root\/tab\/v2|search\/(preset_words|recommend_query\/v2|hot_search|tabs)|search_v3|moments\/contacts|moments_v3|me\/guides|guide_center\/strategy|(answers|articles)\/v2\/\d+|next-(content-)?render|comment_v5\/[^\/]+\/\d+\/(list-headers|root_comment))(\?|$) script-path=https://raw.githubusercontent.com/xingjiu29/Zhihu/refs/heads/main/Zhihu.js, requires-body=true, timeout=10, tag=知乎-内容净化, argument={homeClub,homeHot,sPreset,sGuess,sHot,sAI,sRelSearch,sRelAnswer,flContact,flRecFollow,flRecFeed,ansClub,ansSearch,ansGift,ansCol,ansHotCmt,ansNext,cmtDiscuss,cmtAuthor,cmtSurvey}
+http-request ^https:\/\/www\.zhihu\.com\/zhihu-clean-settings script-path=https://raw.githubusercontent.com/xingjiu29/Zhihu/refs/heads/main/Zhihu.js, timeout=10, tag=知乎-开关面板, argument={homeClub,homeHot,homeAudio,sPreset,sGuess,sHot,sAI,sVoiceHold,sVoiceBar,sRelSearch,sRelAnswer,flContact,flRecFollow,flRecFeed,ansClub,ansSearch,ansGift,ansCol,ansHotCmt,ansAudio,ansAISummary,ansNext,cmtDiscuss,cmtAuthor,cmtSurvey,mcSvip,mcKvip,mcRecent,mcBookshelf,mcGalaxy,mcRing,mineInsp,sbShelf,sbWallet,sbCourse,sbYanxuan,sbCoupon,sbMall,sbVipGift,sbConsult,sbAIWorks,sbYearly,sbCoin,sbCloud}
+http-response ^https:\/\/api\.zhihu\.com\/lab\/api\/config(\?|$) script-path=https://raw.githubusercontent.com/xingjiu29/Zhihu/refs/heads/main/Zhihu.js, requires-body=true, binary-body-mode=true, timeout=10, tag=知乎-实验配置, argument={sAI,sVoiceHold,sVoiceBar,flRecFeed,ansAISummary}
+http-response ^https:\/\/m-cloud\.zhihu\.com\/api\/cloud\/zhihu\/config\/all(\?|$) script-path=https://raw.githubusercontent.com/xingjiu29/Zhihu/refs/heads/main/Zhihu.js, requires-body=true, timeout=10, tag=知乎-云端配置, argument={homeAudio,sPreset,sGuess,sHot,sAI,sVoiceBar,ansGift,ansHotCmt,ansAISummary}
+http-response ^https:\/\/api\.zhihu\.com\/(people\/sidebar_card|unify-consumption\/convenient_entrance_panel)(\?|$) script-path=https://raw.githubusercontent.com/xingjiu29/Zhihu/refs/heads/main/Zhihu.js, requires-body=true, timeout=10, tag=知乎-侧边栏, argument={sbShelf,sbWallet,sbCourse,sbYanxuan,sbCoupon,sbMall,sbVipGift,sbConsult,sbAIWorks,sbYearly,sbCoin,sbCloud}
+http-response ^https:\/\/api\.zhihu\.com\/(unlimited\/go\/my_card\/all|people\/[^\/]+\/profile(\/tab)?)(\?|$) script-path=https://raw.githubusercontent.com/xingjiu29/Zhihu/refs/heads/main/Zhihu.js, requires-body=true, timeout=10, tag=知乎-我的页面, argument={mcSvip,mcKvip,mcRecent,mcBookshelf,mcGalaxy,mcRing,mineInsp}
+http-response ^https:\/\/(api|page-info)\.zhihu\.com\/(commercial_api\/(launch_v2|real_time_launch_v2|real_time_second_floor_v2|real_time_pull_refresh_v2|app_float_layer|search_eggs|banners_v3\/(app_topstory_banner|app_float_corner)|(answer|article)\/\d+\/bottom-v2)|ad-style-service\/request|topstory\/recommend|root\/tab\/v2|search\/(preset_words|recommend_query\/v2|hot_search|tabs)|search_v3|moments\/contacts|moments_v3|me\/guides|guide_center\/strategy|slytherin\/(plus_panel_v2|scene\/coupon_countdown)|event-center\/recommend\/window|content-promotion\/super-coupon\/remind|members\/[^\/]+\/medal_windows|(answers|articles)\/v2\/\d+|next-(content-)?render|comment_v5\/[^\/]+\/\d+\/(list-headers|root_comment))(\?|$) script-path=https://raw.githubusercontent.com/xingjiu29/Zhihu/refs/heads/main/Zhihu.js, requires-body=true, timeout=10, tag=知乎-内容净化, argument={homeClub,homeHot,sPreset,sGuess,sHot,sAI,sRelSearch,sRelAnswer,flContact,flRecFollow,flRecFeed,ansClub,ansSearch,ansGift,ansCol,ansHotCmt,ansAudio,ansAISummary,ansNext,cmtDiscuss,cmtAuthor,cmtSurvey}
 
 [MitM]
 hostname = api.zhihu.com, page-info.zhihu.com, m-cloud.zhihu.com, www.zhihu.com
