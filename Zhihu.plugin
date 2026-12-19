@@ -31,8 +31,8 @@ ansCol = switch, true, tag = 回答-内容所属专栏, desc = 隐藏回答底�
 ansHotCmt = switch, true, tag = 回答-底部悬浮热评, desc = 隐藏回答底部悬浮热评条
 ansAudio = switch, true, tag = 回答-语音听过条, desc = 隐藏回答与文章内的播客听过朗读入口
 ansAISummary = switch, true, tag = 回答-AI总结与划重点, desc = 关闭正文划词/段评/AI 助手总结提示
-ansNext = switch, true, tag = 回答-其他问题与推荐文章, desc = 保留原问题全部回答 仅隐藏往下翻出现的其他问题与推荐文章
-ansNextAll = switch, false, tag = 回答-隐藏下方全部回答与推荐, desc = 开启后只看当前回答或文章 隐藏下方所有其他回答与推荐（默认保留）
+ansNext = switch, true, tag = 回答-其他问题与推荐文章, desc = 保留原问题全部回答，仅隐藏往下翻出现的其他问题与推荐文章
+ansNextAll = switch, false, tag = 回答-隐藏下方全部回答与推荐, desc = 开启后只看当前回答或文章，隐藏下方所有其他回答与推荐（默认保留）
 pinSearch = switch, true, tag = 想法-底部搜索词, desc = 隐藏想法详情页底部的热门搜索词胶囊
 pinRelRec = switch, true, tag = 内容-底部相关推荐, desc = 隐藏想法等内容底部的双列相关推荐瀑布流
 cmtDiscuss = switch, true, tag = 评论-大家在讨论, desc = 隐藏评论区顶部大家在讨论引导条
@@ -73,7 +73,7 @@ http-response ^https:\/\/api\.zhihu\.com\/unify-consumption\/convenient_entrance
 http-response ^https:\/\/api\.zhihu\.com\/lab\/api\/config(\?|$) script-path=https://raw.githubusercontent.com/xingjiu29/Zhihu/refs/heads/main/Zhihu.js, requires-body=true, binary-body-mode=true, timeout=10, tag=知乎-实验配置, argument={sAI,sVoiceHold,sVoiceBar,flRecFeed,ansAISummary}
 http-response ^https:\/\/m-cloud\.zhihu\.com\/api\/cloud\/zhihu\/config\/all(\?|$) script-path=https://raw.githubusercontent.com/xingjiu29/Zhihu/refs/heads/main/Zhihu.js, requires-body=true, timeout=10, tag=知乎-云端配置, argument={homeAudio,sPreset,sGuess,sHot,sAI,sVoiceBar,ansGift,ansHotCmt,ansAISummary}
 http-response ^https:\/\/api\.zhihu\.com\/(unlimited\/go\/my_card\/all|people\/[^\/]+\/profile(\/tab)?)(\?|$) script-path=https://raw.githubusercontent.com/xingjiu29/Zhihu/refs/heads/main/Zhihu.js, requires-body=true, timeout=10, tag=知乎-我的页面, argument={mcSvip,mcKvip,mcRecent,mcBookshelf,mcGalaxy,mcRing,mineInsp,mineCreate,mineComment,mineVote,mineFav,mineFollow}
-http-response ^https:\/\/(api|page-info|www)\.zhihu\.com\/(topstory\/recommend|root\/tab\/v2|search\/tabs|api\/v4\/search\/clicked_recommendation|search_v3|moments\/contacts|moments_v3|(answers|articles|pins)\/v2\/\d+|(simple-)?next-render|comment_v5\/[^\/]+\/\d+\/(list-headers|root_comment))(\?|$) script-path=https://raw.githubusercontent.com/xingjiu29/Zhihu/refs/heads/main/Zhihu.js, requires-body=true, timeout=10, tag=知乎-内容净化, argument={homeClub,homeFollow,homeHot,sAI,sRelSearch,sAlsoSearch,sRelAnswer,flContact,flRecFollow,flRecFeed,ansClub,ansSearch,ansFloatSearch,ansGift,ansCol,ansHotCmt,ansAudio,ansAISummary,ansNext,ansNextAll,pinSearch,cmtDiscuss,cmtAuthor,cmtSurvey}
+http-response ^https:\/\/(api|page-info|www)\.zhihu\.com\/(topstory\/recommend|root\/tab\/v2|search\/tabs|api\/v4\/search\/clicked_recommendation|search_v3|moments\/contacts|moments_v3|(v4\/)?questions\/\d+\/feeds|(answers|articles|pins)\/v2\/\d+|(simple-)?next-render|comment_v5\/[^\/]+\/\d+\/(list-headers|root_comment))(\?|$) script-path=https://raw.githubusercontent.com/xingjiu29/Zhihu/refs/heads/main/Zhihu.js, requires-body=true, timeout=10, tag=知乎-内容净化, argument={homeClub,homeFollow,homeHot,sAI,sRelSearch,sAlsoSearch,sRelAnswer,flContact,flRecFollow,flRecFeed,ansClub,ansSearch,ansFloatSearch,ansGift,ansCol,ansHotCmt,ansAudio,ansAISummary,ansNext,ansNextAll,pinSearch,cmtDiscuss,cmtAuthor,cmtSurvey}
 
 [MitM]
 hostname = api.zhihu.com, page-info.zhihu.com, m-cloud.zhihu.com, www.zhihu.com
