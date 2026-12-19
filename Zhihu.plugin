@@ -1,0 +1,37 @@
+#!name = 知乎去广告
+#!desc = 去除知乎开屏/横幅/信息流/搜索/回答广告 支持插件开关及 App 内「我的-侧边栏-Zhihu」实时控制隐藏/恢复
+#!author = 杏九
+#!tag = 去广告
+#!loon_version = 3.5.3(1014)
+
+
+[Argument]
+hideHomeActivityTab = switch, true, false, tag = 隐藏首页活动Tab(CLUB), desc = 隐藏首页顶部 CLUB 等活动标签
+hideKanshanTab = switch, true, false, tag = 隐藏底栏「看山」(云控), desc = 关闭 zhida_tab 云端开关
+hideSearchPreset = switch, true, false, tag = 隐藏搜索框预设热词, desc = 隐藏首页与搜索框默认推荐热词
+hideSearchGuess = switch, true, false, tag = 隐藏搜索页「猜你想搜」, desc = 隐藏搜索页猜你想搜模块
+hideSearchHot = switch, true, false, tag = 隐藏搜索页「大家都在搜」, desc = 隐藏搜索页热搜榜
+hideSearchAI = switch, true, false, tag = 隐藏搜索页「AI 搜索」, desc = 隐藏 AI 搜索开关、结果页 AI 标签与卡片
+hideSearchVoice = switch, true, false, tag = 隐藏「按住提问/继续提问」, desc = 关闭搜索语音与底部继续提问栏
+hideSearchRelated = switch, true, false, tag = 隐藏「相关搜索」, desc = 隐藏搜索结果与回答流中的相关搜索
+hideFollowContacts = switch, true, false, tag = 隐藏「通讯录/推荐关注」, desc = 隐藏关注页通讯录横幅与推荐关注
+hideFollowRecommend = switch, true, false, tag = 隐藏关注页「为你推荐」, desc = 隐藏关注页非关注答主推荐卡片
+hidePushGuide = switch, true, false, tag = 隐藏「开启推送通知」弹窗, desc = 隐藏消息页与各场景开启通知引导
+hideAnswerClub = switch, true, false, tag = 隐藏回答「相关圈子」, desc = 隐藏回答底部相关圈子推荐
+hideAnswerSearchWord = switch, true, false, tag = 隐藏回答底部搜索词, desc = 隐藏回答下方热门搜索词胶囊
+hideAnswerGift = switch, true, false, tag = 隐藏回答「送礼物」, desc = 隐藏回答底部礼物打赏按钮
+hideAnswerColumn = switch, true, false, tag = 隐藏回答「内容所属专栏」, desc = 隐藏回答底部专栏推荐卡片
+hideAnswerHotComment = switch, true, false, tag = 隐藏回答底部悬浮热评, desc = 隐藏回答底部悬浮热评条
+hideCommentHeader = switch, true, false, tag = 隐藏评论区顶部推荐与作者卡, desc = 隐藏评论区「大家在讨论」与作者卡片
+hideCommentSurvey = switch, true, false, tag = 隐藏评论氛围调查, desc = 隐藏评论区底部满意度表情调查
+hideSidebarMenu = switch, true, false, tag = 隐藏我的侧边栏多余菜单, desc = 隐藏书架/钱包/课程/商城/会员好礼/云空间等
+hideMineCards = switch, true, false, tag = 隐藏我的页横滑卡片, desc = 隐藏盐选/知识会员卡及最近浏览/书架/星系/圈子
+hideMineInspiration = switch, true, false, tag = 隐藏我的页「灵感」Tab, desc = 隐藏个人主页中的灵感标签
+
+[Script]
+http-request ^https:\/\/www\.zhihu\.com\/zhihu-clean-settings script-path = https://raw.githubusercontent.com/xingjiu29/Zhihu/refs/heads/main/Zhihu.js, requires-body = true, argument = {hideHomeActivityTab,hideKanshanTab,hideSearchPreset,hideSearchGuess,hideSearchHot,hideSearchAI,hideSearchVoice,hideSearchRelated,hideFollowContacts,hideFollowRecommend,hidePushGuide,hideAnswerClub,hideAnswerSearchWord,hideAnswerGift,hideAnswerColumn,hideAnswerHotComment,hideCommentHeader,hideCommentSurvey,hideSidebarMenu,hideMineCards,hideMineInspiration}, tag = 知乎开关面板
+http-response ^https:\/\/api\.zhihu\.com\/lab\/api\/config script-path = https://raw.githubusercontent.com/xingjiu29/Zhihu/refs/heads/main/Zhihu.js, requires-body = true, binary-body-mode = true, argument = {hideHomeActivityTab,hideKanshanTab,hideSearchPreset,hideSearchGuess,hideSearchHot,hideSearchAI,hideSearchVoice,hideSearchRelated,hideFollowContacts,hideFollowRecommend,hidePushGuide,hideAnswerClub,hideAnswerSearchWord,hideAnswerGift,hideAnswerColumn,hideAnswerHotComment,hideCommentHeader,hideCommentSurvey,hideSidebarMenu,hideMineCards,hideMineInspiration}, tag = 知乎实验配置
+http-response ^https:\/\/(api|page-info|m-cloud)\.zhihu\.com\/(commercial_api\/(launch_v2|real_time_launch_v2|real_time_second_floor_v2|real_time_pull_refresh_v2|app_float_layer|search_eggs|banners_v3\/(app_topstory_banner|app_float_corner)|(answer|article)\/\d+\/bottom-v2)|ad-style-service\/request|topstory\/recommend|root\/tab\/v2|search\/(preset_words|recommend_query\/v2|hot_search|tabs)|search_v3|people\/(sidebar_card|[^\/]+\/profile(\/tab)?)|unlimited\/go\/my_card\/all|moments\/contacts|moments_v3|me\/guides|guide_center\/strategy|(answers|articles)\/v2\/\d+|next-(content-)?render|comment_v5\/[^\/]+\/\d+\/(list-headers|root_comment)|api\/cloud\/zhihu\/config\/all)(\?|$) script-path = https://raw.githubusercontent.com/xingjiu29/Zhihu/refs/heads/main/Zhihu.js, requires-body = true, argument = {hideHomeActivityTab,hideKanshanTab,hideSearchPreset,hideSearchGuess,hideSearchHot,hideSearchAI,hideSearchVoice,hideSearchRelated,hideFollowContacts,hideFollowRecommend,hidePushGuide,hideAnswerClub,hideAnswerSearchWord,hideAnswerGift,hideAnswerColumn,hideAnswerHotComment,hideCommentHeader,hideCommentSurvey,hideSidebarMenu,hideMineCards,hideMineInspiration}, tag = 知乎去广告与净化
+
+[MitM]
+hostname = api.zhihu.com, page-info.zhihu.com, m-cloud.zhihu.com, www.zhihu.com
