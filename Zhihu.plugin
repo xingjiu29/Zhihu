@@ -1,5 +1,5 @@
 #!name = 知乎去广告
-#!desc = 去除知乎开屏/横幅/信息流/搜索/回答广告 支持插件开关及 App 内「侧边栏-Zhihu」控制隐藏/恢复54项细分开关
+#!desc = 移除开屏/首页Banner/信息流/搜索/回答等全场景广告 支持插件开关及App内「首页/我的页-侧边栏-Zhihu」控制隐藏/恢复54项细分开关
 #!author = 杏九
 #!tag = 去广告
 #!icon = https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/07/14/06/0714065f-9380-dc39-6978-f8f12e9b6c63/AppIcon-0-0-1x_U007emarketing-0-7-0-sRGB-85-220.png/512x512bb.jpg
