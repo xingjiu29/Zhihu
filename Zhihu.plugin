@@ -6,78 +6,108 @@
 #!loon_version = 3.5.3(1014)
 
 [Argument]
-homeClub = switch, true, tag = 首页-活动Tab(CLUB), desc = 隐藏首页顶部 CLUB 等活动标签
-homeFollow = switch, false, tag = 首页-关注Tab, desc = 隐藏首页顶部关注标签（默认保留）
-homeHot = switch, true, tag = 首页-热榜Tab, desc = 隐藏首页顶部热榜标签
-hotWatching = switch, true, tag = 热榜-底部大家都在看, desc = 隐藏热榜页底部的大家都在看推荐流
-homeAudio = switch, true, tag = 首页-右上角听, desc = 关闭顶栏右上角听书入口
-homeSbRing = switch, false, tag = 首页侧边栏-常逛圈子, desc = 隐藏首页左侧边栏中的常逛圈子（默认保留）
-sPreset = switch, true, tag = 搜索-搜索框预设热词, desc = 隐藏首页与搜索框默认推荐热词
-sGuess = switch, true, tag = 搜索-猜你想搜, desc = 隐藏搜索页猜你想搜并关闭缓存骨架屏
-sHot = switch, true, tag = 搜索-大家都在搜, desc = 隐藏搜索页热搜榜并关闭缓存骨架屏
-sAI = switch, true, tag = 搜索-AI搜索Tab与卡片, desc = 隐藏搜索结果页 AI 标签与 AI 卡片
-sVoiceHold = switch, true, tag = 搜索-按住提问, desc = 关闭搜索主页语音按住提问按钮
-sVoiceBar = switch, true, tag = 搜索-继续提问或按住说话, desc = 关闭搜索结果底部继续提问栏
-sRelSearch = switch, true, tag = 搜索-搜索结果相关搜索, desc = 隐藏搜索结果页中的相关搜索模块
-sAlsoSearch = switch, true, tag = 搜索-大家还搜了, desc = 隐藏搜索结果页大家还搜了
-sRelAnswer = switch, true, tag = 搜索-回答流相关搜索, desc = 隐藏回答流插页中的相关搜索模块
-flContact = switch, true, tag = 关注-通讯录朋友横幅, desc = 隐藏关注页通讯录朋友引导横幅
-flRecFollow = switch, true, tag = 关注-推荐关注列表, desc = 隐藏关注页推荐关注答主列表
-flRecFeed = switch, true, tag = 关注-为你推荐, desc = 隐藏关注页非关注答主推荐卡片
-ansClub = switch, true, tag = 回答-相关圈子, desc = 隐藏回答底部相关圈子推荐
-ansSearch = switch, true, tag = 回答-底部搜索词, desc = 隐藏回答下方热门搜索词胶囊
-ansFloatSearch = switch, true, tag = 回答-右下角悬浮搜索词, desc = 隐藏回答与文章右下角悬浮搜索胶囊
-ansGift = switch, true, tag = 回答-送礼物, desc = 隐藏回答底部礼物打赏按钮
-ansCol = switch, true, tag = 回答-内容所属专栏, desc = 隐藏回答底部所属专栏推荐卡片
-ansHotCmt = switch, true, tag = 回答-底部悬浮热评, desc = 隐藏回答底部悬浮热评条
-ansAudio = switch, true, tag = 回答-语音听过条, desc = 隐藏回答与文章内的播客听过朗读入口
-ansAISummary = switch, true, tag = 回答-AI总结与划重点, desc = 关闭正文划词/段评/AI 助手总结提示
-ansNext = switch, true, tag = 回答-其他问题与推荐文章, desc = 保留原问题全部回答，仅隐藏往下翻出现的其他问题与推荐文章
-ansNextAll = switch, false, tag = 回答-隐藏下方全部回答与推荐, desc = 开启后只看当前回答或文章 隐藏下方所有其他回答与推荐（默认保留）
-pinSearch = switch, true, tag = 想法-底部搜索词, desc = 隐藏想法详情页底部的热门搜索词胶囊
-pinRelRec = switch, true, tag = 内容-底部相关推荐, desc = 隐藏想法等内容底部的双列相关推荐瀑布流
-cmtDiscuss = switch, true, tag = 评论-大家在讨论, desc = 隐藏评论区顶部大家在讨论引导条
-cmtAuthor = switch, true, tag = 评论-作者关注卡, desc = 隐藏评论区顶部作者信息卡片
-cmtSurvey = switch, true, tag = 评论-评论氛围调查, desc = 隐藏评论区底部满意度表情调查
-mcSvip = switch, true, tag = 我的-开通盐选会员卡, desc = 隐藏我的页横滑盐选会员卡片
-mcKvip = switch, true, tag = 我的-开通知识会员卡, desc = 隐藏我的页横滑知识会员卡片
-mcRecent = switch, true, tag = 我的-横滑卡最近浏览, desc = 隐藏我的页横滑区最近浏览
-mcBookshelf = switch, true, tag = 我的-横滑卡我的书架, desc = 隐藏我的页横滑区我的书架
-mcGalaxy = switch, true, tag = 我的-横滑卡社交星系, desc = 隐藏我的页横滑区知乎社交星系
-mcRing = switch, true, tag = 我的-横滑卡圈子广场, desc = 隐藏我的页横滑区圈子广场
-mineInsp = switch, true, tag = 我的-灵感Tab, desc = 隐藏个人主页中的灵感标签
-mineCreate = switch, false, tag = 我的-创作Tab, desc = 隐藏创作标签（默认保留）
-mineComment = switch, false, tag = 我的-评论Tab, desc = 隐藏评论标签（默认保留）
-mineVote = switch, false, tag = 我的-赞同Tab, desc = 隐藏赞同标签（默认保留）
-mineFav = switch, false, tag = 我的-收藏Tab, desc = 隐藏收藏标签（默认保留）
-mineFollow = switch, false, tag = 我的-关注Tab, desc = 隐藏关注标签（默认保留）
-sbChallenge = switch, true, tag = 侧边栏-打卡挑战, desc = 隐藏我的侧边栏顶部「打卡挑战」
-sbCreator = switch, true, tag = 侧边栏-创作中心, desc = 隐藏我的侧边栏顶部「创作中心」
-sbShelf = switch, true, tag = 侧边栏-我的书架, desc = 隐藏我的侧边栏「我的书架」
-sbWallet = switch, true, tag = 侧边栏-我的钱包, desc = 隐藏我的侧边栏「我的钱包」
-sbCourse = switch, true, tag = 侧边栏-我的课程, desc = 隐藏我的侧边栏「我的课程」
-sbYanxuan = switch, true, tag = 侧边栏-盐言作者助手, desc = 隐藏我的侧边栏「盐言作者助手」
-sbCoupon = switch, true, tag = 侧边栏-超赞包, desc = 隐藏我的侧边栏「超赞包」
-sbMall = switch, true, tag = 侧边栏-商城, desc = 隐藏我的侧边栏「商城」
-sbVipGift = switch, true, tag = 侧边栏-会员好礼, desc = 隐藏我的侧边栏「会员好礼」
-sbConsult = switch, true, tag = 侧边栏-付费咨询, desc = 隐藏我的侧边栏「付费咨询」
-sbAIWorks = switch, true, tag = 侧边栏-AI Works, desc = 隐藏我的侧边栏「AI Works」
-sbYearly = switch, true, tag = 侧边栏-年度盘点, desc = 隐藏我的侧边栏「年度盘点」
-sbCoin = switch, true, tag = 侧边栏-金币中心, desc = 隐藏我的侧边栏「金币中心」
-sbCloud = switch, true, tag = 侧边栏-云空间, desc = 隐藏我的侧边栏「云空间」
+tabShortDrama = switch, true, tag = 底栏-短剧Tab, desc = 隐藏底部导航栏中的短剧标签
+tabVip = switch, true, tag = 底栏-会员Tab, desc = 隐藏底部导航栏中的会员标签
+tabFindMovie = switch, true, tag = 底栏-淘好片Tab, desc = 隐藏底部导航栏中的淘好片标签
+homeStudyIcon = switch, true, tag = 首页-学习时刻图标, desc = 隐藏首页搜索栏右侧学习时刻运营图标
+homeFloatBall = switch, true, tag = 首页-活动悬浮球, desc = 隐藏首页边缘浮动活动入口球
+homePromo = switch, true, tag = 首页-老朋友限时特惠横幅, desc = 隐藏首页顶部会员特惠横幅卡片
+sbCoin = switch, true, tag = 侧边栏-酷金币兑好礼, desc = 隐藏首页左侧边栏酷金币签到与任务模块
+sbBuy = switch, true, tag = 侧边栏-周边好物, desc = 隐藏首页左侧边栏优酷购/小卡/周边模块
+sbGame = switch, true, tag = 侧边栏-即点即玩, desc = 隐藏首页左侧边栏小游戏与抽奖模块
+sPreset = switch, true, tag = 搜索-搜索框预设热词, desc = 隐藏首页与搜索框默认填充推荐词
+sHomeAIIcon = switch, true, tag = 搜索-主页左上角AI图标, desc = 隐藏搜索主页顶部左侧AI入口图标
+sHomeAIBubble = switch, true, tag = 搜索-欢迎使用AI搜索气泡, desc = 隐藏搜索主页AI提示气泡与提问推荐词
+sResultAI = switch, true, tag = 搜索-结果页问AI入口, desc = 隐藏搜索结果页右上角问AI按钮
+sDiscover = switch, true, tag = 搜索-搜索发现, desc = 隐藏搜索主页搜索发现热词区
+sRankList = switch, true, tag = 搜索-榜单, desc = 隐藏搜索主页热搜/电视剧/动漫等榜单区
+sFilterMovie = switch, true, tag = 搜索-筛选找片, desc = 隐藏搜索主页筛选找片入口块
+sShortVideoTab = switch, true, tag = 搜索-短视频Tab, desc = 隐藏搜索结果顶部短视频分类标签
+sRelSearch = switch, true, tag = 搜索-相关搜索, desc = 隐藏搜索结果信息流中的相关搜索词卡
+sRelWorks = switch, true, tag = 搜索-相关作品, desc = 隐藏搜索结果中的相关作品推荐块
+sRelShortVideo = switch, true, tag = 搜索-相关短视频, desc = 隐藏搜索结果中的相关短视频横滑块
+sMoreWorks = switch, true, tag = 搜索-更多影视作品, desc = 隐藏搜索结果底部更多影视作品推荐流
+mineHot = switch, true, tag = 我的-畅享热播好内容, desc = 隐藏我的页热播剧集横滑卡片
+minePromo = switch, true, tag = 我的-会员特惠横条, desc = 隐藏我的页会员特惠与现金红包引导条
+mineVipBenefit = switch, true, tag = 我的-会员权益, desc = 隐藏我的页九宫格中的会员权益列
+mineActivity = switch, true, tag = 我的-兴趣活动, desc = 隐藏我的页九宫格中的兴趣活动列
+mineWelfare = switch, true, tag = 我的-福利中心, desc = 隐藏我的页九宫格中的福利中心列
+mineExclusiveRec = switch, true, tag = 我的-今日给您的专属推荐, desc = 隐藏我的页今日专属推荐剧集区
+mineGuessLike = switch, true, tag = 我的-猜你喜欢, desc = 隐藏我的页底部猜你喜欢分页信息流
+vipCoin = switch, true, tag = 会员-酷金币兑好物, desc = 隐藏会员页中的酷金币兑好物与任务模块
+playFreeFlow = switch, true, tag = 播放页-我要免流量提示, desc = 隐藏移动网络播放时的免流量推广条
+playVipBanner = switch, true, tag = 播放页-88VIP开通横幅与按钮, desc = 隐藏播放器下方88VIP大黑卡及折叠开通按钮
+playHighlightsTab = switch, true, tag = 播放页-看点Tab, desc = 隐藏播放页顶部看点标签
+playDirectCard = switch, true, tag = 播放页-直通卡Tab, desc = 隐藏播放页顶部直通卡标签
+playBookmark = switch, true, tag = 播放页-抽书签Tab, desc = 隐藏播放页顶部抽书签标签
+playRoleWall = switch, true, tag = 播放页-角色墙Tab, desc = 隐藏播放页顶部角色墙标签
+playCloudMerch = switch, true, tag = 播放页-云周边Tab, desc = 隐藏播放页顶部云周边标签
+playMatchGame = switch, true, tag = 播放页-对对碰Tab, desc = 隐藏播放页顶部对对碰标签
+playClub = switch, true, tag = 播放页-剧乐部Tab, desc = 隐藏播放页顶部剧乐部标签
+playStarCard = switch, true, tag = 播放页-星星卡Tab, desc = 隐藏播放页顶部星星卡标签
+playOtherTabs = switch, true, tag = 播放页-其他运营活动Tab, desc = 隐藏其余非核心跳转类运营活动标签
+playBehindScenes = switch, true, tag = 播放页-花絮与精彩片段, desc = 隐藏选集下方花絮、专访与精彩片段卡
+playExtraClips = switch, true, tag = 播放页-周边与专题视频, desc = 隐藏选集下方衍生周边与专题视频卡
+playRank = switch, true, tag = 播放页-播放页榜单, desc = 隐藏播放页下方热度与分类排行榜单
+playRec = switch, true, tag = 播放页-为你推荐, desc = 隐藏播放页底部为你推荐剧集流
+cmtNotice = switch, true, tag = 讨论区-顶部滚动公告, desc = 隐藏讨论区顶部新剧与活动横幅公告
+cmtTopic = switch, true, tag = 讨论区-主创团建与热聊, desc = 隐藏讨论区主创团建及话题互动横卡
 
 [Rule]
-DOMAIN, sugar.zhihu.com, REJECT
+DOMAIN, amdc.m.youku.com, REJECT
+DOMAIN, msgacs.youku.com, REJECT
+IP-CIDR, 203.119.169.134/32, REJECT, no-resolve
+IP-CIDR, 203.119.169.225/32, REJECT, no-resolve
+IP-CIDR, 39.98.22.144/32, REJECT, no-resolve
+IP-CIDR, 203.119.191.219/32, REJECT, no-resolve
+IP-CIDR, 203.119.169.70/32, REJECT, no-resolve
+IP-CIDR, 11.165.222.230/32, REJECT, no-resolve
+IP-CIDR6, 2408:4001:f00::19e/128, REJECT, no-resolve
+IP-CIDR6, 2408:4001:f10::1f2/128, REJECT, no-resolve
+IP-CIDR6, 2408:4001:f10::c6/128, REJECT, no-resolve
+IP-CIDR6, 2408:4001:f00::bc/128, REJECT, no-resolve
+IP-CIDR6, 2408:4001:f10::fe/128, REJECT, no-resolve
+IP-CIDR, 59.82.113.219/32, REJECT, no-resolve
+IP-CIDR, 59.82.113.10/32, REJECT, no-resolve
+AND, ((DOMAIN, youku-acs.m.taobao.com), (PROTOCOL, UDP)), REJECT
+AND, ((DOMAIN, acs.youku.com), (PROTOCOL, UDP)), REJECT
+AND, ((DOMAIN, acs.youkuplay.com), (PROTOCOL, UDP)), REJECT
+AND, ((DOMAIN, youku-acs.m.taobao.com), (DEST-PORT, 80)), REJECT
+AND, ((DOMAIN, acs.youku.com), (DEST-PORT, 80)), REJECT
+AND, ((DOMAIN, acs.youkuplay.com), (DEST-PORT, 80)), REJECT
+DOMAIN, adx-core.youku.com, REJECT
+DOMAIN, adx-open-service.youku.com, REJECT
+DOMAIN, cad.youku.com, REJECT
+DOMAIN, ykad-data.youku.com, REJECT
+DOMAIN, youku-dsp-cdn.youku.com, REJECT
+DOMAIN, youku-crm-product.youku.com, REJECT
+DOMAIN-SUFFIX, atm.youku.com, REJECT
+DOMAIN-SUFFIX, innoads.cn, REJECT
+DOMAIN-SUFFIX, yunxish.com, REJECT
+DOMAIN, cpc-service-square.iggrowth.cn, REJECT
+DOMAIN, cap-rta-toc.wldmarket.com, REJECT
+DOMAIN, v2.reachmax.cn, REJECT
+DOMAIN, tk2.vlion.cn, REJECT
+DOMAIN, sdk.1rtb.net, REJECT
+DOMAIN, sdk-log.partner.sm.cn, REJECT
+DOMAIN, impdsp.meituan.com, REJECT
+DOMAIN, clickdsp.meituan.com, REJECT
+DOMAIN, t-dsp.pinduoduo.com, REJECT
+DOMAIN, origin-api.vryfh.top, REJECT
+DOMAIN, rcv.aiclk.com, REJECT
+DOMAIN, cpc-service-square.58iclick.com, REJECT
+DOMAIN, i.qchannel03.cn, REJECT
+DOMAIN, yktd.m.cn.miaozhen.com, REJECT
+DOMAIN, pyk.in-neo.cn, REJECT
 
 [Script]
-http-request ^https:\/\/www\.zhihu\.com\/zhihu-clean-settings script-path=https://raw.githubusercontent.com/xingjiu29/Zhihu/refs/heads/main/Zhihu.js, timeout=10, tag=知乎-开关面板, argument={homeClub,homeFollow,homeHot,hotWatching,homeAudio,homeSbRing,sPreset,sGuess,sHot,sAI,sVoiceHold,sVoiceBar,sRelSearch,sAlsoSearch,sRelAnswer,flContact,flRecFollow,flRecFeed,ansClub,ansSearch,ansFloatSearch,ansGift,ansCol,ansHotCmt,ansAudio,ansAISummary,ansNext,ansNextAll,pinSearch,pinRelRec,cmtDiscuss,cmtAuthor,cmtSurvey,mcSvip,mcKvip,mcRecent,mcBookshelf,mcGalaxy,mcRing,mineInsp,mineCreate,mineComment,mineVote,mineFav,mineFollow,sbChallenge,sbCreator,sbShelf,sbWallet,sbCourse,sbYanxuan,sbCoupon,sbMall,sbVipGift,sbConsult,sbAIWorks,sbYearly,sbCoin,sbCloud}
-http-request ^https:\/\/api\.zhihu\.com\/people\/sidebar_card(\?|$) script-path=https://raw.githubusercontent.com/xingjiu29/Zhihu/refs/heads/main/Zhihu.js, timeout=10, tag=知乎-侧边栏响应, argument={sbChallenge,sbCreator,sbShelf,sbWallet,sbCourse,sbYanxuan,sbCoupon,sbMall,sbVipGift,sbConsult,sbAIWorks,sbYearly,sbCoin,sbCloud}
-http-request ^https:\/\/(api|page-info|www|billboard-er)\.zhihu\.com\/(commercial_api\/(launch_v2|real_time_launch_v2|real_time_second_floor_v2|real_time_pull_refresh_v2|app_float_layer|search_eggs|reward_video|sdk\/prefetch|banners_v3\/[^\/\?]+|(answer|article|question|pin)\/\d+\/bottom-v2)|ad-style-service\/request|me\/guides|guide_center\/strategy|slytherin\/(plus_panel_v2|scene\/coupon_countdown|scenes\/material)|event-center\/recommend\/window|content-promotion\/super-coupon\/remind|members\/[^\/]+\/medal_windows|unlimited\/go\/my_card\/all|related_recommend\/feed\/waterfall|(v\d+\/)?topstory\/hot-lists?\/everyone-seeing|rhea\/qa_ad_card\/.+|api\/v1\/blue_page\/superquestion\/\d+\/answer\/\d+\/coupon|api\/v4\/(answers|articles|pins)\/\d+\/recommendations|api\/v4\/(answers|articles)\/\d+\/included-column|api\/v4\/search\/related_queries\/(answer|article|pin)\/\d+|api\/v4\/crm\/(answer|article|question|pin)\/\d+\/advisor_cards|api\/v4\/creator\/people\/[^\/]+\/promotion|search\/(preset_words|recommend_query\/v2(\/tabs)?|hot_search))(\?|$) script-path=https://raw.githubusercontent.com/xingjiu29/Zhihu/refs/heads/main/Zhihu.js, timeout=10, tag=知乎-去广告, argument={hotWatching,sPreset,sGuess,sHot,mcSvip,mcKvip,pinRelRec,ansSearch,ansCol}
-http-response ^https:\/\/api\.zhihu\.com\/unify-consumption\/convenient_entrance_panel(\?|$) script-path=https://raw.githubusercontent.com/xingjiu29/Zhihu/refs/heads/main/Zhihu.js, requires-body=true, timeout=10, tag=知乎-首页侧边栏, argument={homeSbRing}
-http-response ^https:\/\/api\.zhihu\.com\/lab\/api\/config(\?|$) script-path=https://raw.githubusercontent.com/xingjiu29/Zhihu/refs/heads/main/Zhihu.js, requires-body=true, binary-body-mode=true, timeout=10, tag=知乎-实验配置, argument={sAI,sVoiceHold,sVoiceBar,flRecFeed,ansAISummary}
-http-response ^https:\/\/m-cloud\.zhihu\.com\/api\/cloud\/zhihu\/config\/all(\?|$) script-path=https://raw.githubusercontent.com/xingjiu29/Zhihu/refs/heads/main/Zhihu.js, requires-body=true, timeout=10, tag=知乎-云端配置, argument={homeAudio,sPreset,sGuess,sHot,sAI,sVoiceBar,ansGift,ansHotCmt,ansAISummary}
-http-response ^https:\/\/api\.zhihu\.com\/(unlimited\/go\/my_card\/all|people\/[^\/]+\/profile(\/tab)?)(\?|$) script-path=https://raw.githubusercontent.com/xingjiu29/Zhihu/refs/heads/main/Zhihu.js, requires-body=true, timeout=10, tag=知乎-我的页面, argument={mcSvip,mcKvip,mcRecent,mcBookshelf,mcGalaxy,mcRing,mineInsp,mineCreate,mineComment,mineVote,mineFav,mineFollow}
-http-response ^https:\/\/(api|page-info|www|billboard-er)\.zhihu\.com\/((v\d+\/)?topstory\/(recommend|hot-lists?\/[^\/\?]+)|root\/tab\/v2|search\/tabs|api\/v4\/search\/clicked_recommendation|search_v3|moments\/contacts|moments_v3|(v4\/)?questions\/\d+\/(feeds|answers)|v5\.1\/topics\/\d+\/feeds\/[^\/\?]+|rings\/v1\/\d+\/feeds\/[^\/\?]+|(answers|articles|pins)\/v2\/\d+|appview\/v2\/(answer|article)\/\d+|(simple-)?next-render|comment_v5\/[^\/]+\/\d+\/(list-headers|root_comment))(\?|$) script-path=https://raw.githubusercontent.com/xingjiu29/Zhihu/refs/heads/main/Zhihu.js, requires-body=true, timeout=10, tag=知乎-内容净化, argument={homeClub,homeFollow,homeHot,hotWatching,sAI,sRelSearch,sAlsoSearch,sRelAnswer,flContact,flRecFollow,flRecFeed,ansClub,ansSearch,ansFloatSearch,ansGift,ansCol,ansHotCmt,ansAudio,ansAISummary,ansNext,ansNextAll,pinSearch,cmtDiscuss,cmtAuthor,cmtSurvey}
+http-request ^https:\/\/activity\.youku\.com\/youku-clean-settings script-path=https://raw.githubusercontent.com/xingjiu29/Youku/refs/heads/main/Youku.js, timeout=10, tag=优酷-开关面板, argument={tabShortDrama,tabVip,tabFindMovie,homeStudyIcon,homeFloatBall,homePromo,sbCoin,sbBuy,sbGame,sPreset,sHomeAIIcon,sHomeAIBubble,sResultAI,sDiscover,sRankList,sFilterMovie,sShortVideoTab,sRelSearch,sRelWorks,sRelShortVideo,sMoreWorks,mineHot,minePromo,mineVipBenefit,mineActivity,mineWelfare,mineExclusiveRec,mineGuessLike,vipCoin,playFreeFlow,playVipBanner,playHighlightsTab,playDirectCard,playBookmark,playRoleWall,playCloudMerch,playMatchGame,playClub,playStarCard,playOtherTabs,playBehindScenes,playExtraClips,playRank,playRec,cmtNotice,cmtTopic}
+http-request ^https:\/\/dorangesource\.alicdn\.com\/nsyk[a-z]+\.json(\?|$) script-path=https://raw.githubusercontent.com/xingjiu29/Youku/refs/heads/main/Youku.js, timeout=10, tag=优酷-云控本地极速下发
+http-request ^https?:\/\/yk-ssp\.ad\.youku\.com\/ script-path=https://raw.githubusercontent.com/xingjiu29/Youku/refs/heads/main/Youku.js, timeout=10, tag=优酷-极速去广告
+http-request ^https:\/\/(un-acs\.youku\.com|youku-acs\.m\.taobao\.com|acs\.youkuplay\.com|acs\.youku\.com|acs\.m\.taobao\.com)\/gw\/mtop\.youku\.(xspace\.poplayer\.position\.query|xspace\.system\.layer\.query|xspace\.intelligence\.gettotalconfig\.withdebug|vip\.vserve\.dialog\.query|dsp\.asa\.payload)\/ script-path=https://raw.githubusercontent.com/xingjiu29/Youku/refs/heads/main/Youku.js, timeout=10, tag=优酷-弹窗与广告配置拦截
+http-response ^https:\/\/dorangesource\.alicdn\.com\/im[a-z0-9]+\.json(\?|$) script-path=https://raw.githubusercontent.com/xingjiu29/Youku/refs/heads/main/Youku.js, requires-body=true, timeout=10, tag=优酷-云控索引接管
+http-response ^https?:\/\/ups\.youku\.com\/ups\/qget\.json(\?|$) script-path=https://raw.githubusercontent.com/xingjiu29/Youku/refs/heads/main/Youku.js, requires-body=true, timeout=10, tag=优酷-预览流去广告
+http-response ^https:\/\/(un-acs\.youku\.com|youku-acs\.m\.taobao\.com|acs\.youkuplay\.com|acs\.youku\.com|acs\.m\.taobao\.com)\/gw\/(mtop\.youku\.play\.ups\.appinfo\.get|mtop\.youku\.pisp\.scripts\.get|mtop\.youku\.madai\.aps\.appconfigservice\.get|mtop\.youku\.haidai\.lantern\.appconfig\.get|mtop\.youku\.columbus\.home\.(query|feed|module)|mtop\.youku\.columbus\.uc\.query|mtop\.youku\.soku\.yksearch|mtop\.youku\.soku\.common\.homeaientrance\.gethit|mtop\.youku\.xspace\.play\.position\.preload\.query|mtop\.youku\.columbus\.gateway\.new\.execute|mtop\.youku\.columbus\.ycp\.query|mtop\.relationrecommend\.wirelessrecommend\.recommend)\/ script-path=https://raw.githubusercontent.com/xingjiu29/Youku/refs/heads/main/Youku.js, requires-body=true, timeout=10, tag=优酷-去广告与内容净化, argument={tabShortDrama,tabVip,tabFindMovie,homeStudyIcon,homeFloatBall,homePromo,sbCoin,sbBuy,sbGame,sPreset,sHomeAIIcon,sHomeAIBubble,sResultAI,sDiscover,sRankList,sFilterMovie,sShortVideoTab,sRelSearch,sRelWorks,sRelShortVideo,sMoreWorks,mineHot,minePromo,mineVipBenefit,mineActivity,mineWelfare,mineExclusiveRec,mineGuessLike,vipCoin,playFreeFlow,playVipBanner,playHighlightsTab,playDirectCard,playBookmark,playRoleWall,playCloudMerch,playMatchGame,playClub,playStarCard,playOtherTabs,playBehindScenes,playExtraClips,playRank,playRec,cmtNotice,cmtTopic}
 
 [MitM]
-hostname = api.zhihu.com, page-info.zhihu.com, m-cloud.zhihu.com, www.zhihu.com, billboard-er.zhihu.com
+hostname = yk-ssp.ad.youku.com, ups.youku.com, un-acs.youku.com, youku-acs.m.taobao.com, acs.youkuplay.com, acs.youku.com, acs.m.taobao.com, dorangesource.alicdn.com, activity.youku.com
