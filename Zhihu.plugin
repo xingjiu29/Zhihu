@@ -19,7 +19,7 @@ sAI = switch, true, tag = 搜索-AI搜索Tab与卡片, desc = 隐藏搜索结果
 sVoiceHold = switch, true, tag = 搜索-按住提问, desc = 关闭搜索主页语音按住提问按钮
 sVoiceBar = switch, true, tag = 搜索-继续提问或按住说话, desc = 关闭搜索结果底部继续提问栏
 sRelSearch = switch, true, tag = 搜索-搜索结果相关搜索, desc = 隐藏搜索结果页中的相关搜索模块
-sAlsoSearch = switch, true, tag = 搜索-大家还搜了, desc = 隐藏搜索结果页点击返回后插入的大家还搜了
+sAlsoSearch = switch, true, tag = 搜索-大家还搜了, desc = 隐藏搜索结果页大家还搜了
 sRelAnswer = switch, true, tag = 搜索-回答流相关搜索, desc = 隐藏回答流插页中的相关搜索模块
 flContact = switch, true, tag = 关注-通讯录朋友横幅, desc = 隐藏关注页通讯录朋友引导横幅
 flRecFollow = switch, true, tag = 关注-推荐关注列表, desc = 隐藏关注页推荐关注答主列表
